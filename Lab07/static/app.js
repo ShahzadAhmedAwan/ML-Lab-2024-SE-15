@@ -1,7 +1,7 @@
 (() => {
   const API = window.API_BASE || "";
   const $ = (id) => document.getElementById(id);
-  let opts, timer, ctl, lastPrice = null, activeModelId = null, modelList = [], saleTypeMap = {};
+  let opts, ctl, predictionRequest = 0, lastPrice = null, activeModelId = null, modelList = [], saleTypeMap = {};
 
   /* ---------- formatting (Pakistani style: lakh / crore, 20,01,000) ---------- */
   const fmtLakh = (x) => x >= 100 ? { n: (x / 100).toFixed(2), u: "crore" }
@@ -58,7 +58,33 @@
     requestAnimationFrame(step);
   }
 
+  function updatePeek() {
+    const rect = $("result").getBoundingClientRect();
+    const visible = rect.bottom > 0 && rect.top < window.innerHeight;
+    $("peek").hidden = visible || !$("priceUnit").textContent;
+  }
+
+  function clearEstimate() {
+    predictionRequest += 1;
+    if (ctl) ctl.abort();
+    ctl = null;
+    $("resultContent").hidden = true;
+    $("resultEmpty").hidden = false;
+    $("resultLoading").hidden = true;
+    $("error").hidden = true;
+    $("resultDetails").open = false;
+    $("result").setAttribute("aria-busy", "false");
+    $("estimateLabel").textContent = "Get estimate";
+    $("estimateButton").disabled = false;
+    $("estimateButton").hidden = false;
+    $("peek").hidden = true;
+    lastPrice = null;
+  }
+
   function render(r, car) {
+    $("resultContent").hidden = false;
+    $("resultEmpty").hidden = true;
+    $("resultLoading").hidden = true;
     const f = fmtLakh(r.price_lakh), prevUnit = $("priceUnit").textContent;
     animateNumber($("priceNum"), r.price_lakh, prevUnit && prevUnit !== f.u);
     $("priceUnit").textContent = f.u;
@@ -86,6 +112,10 @@
     $("resultDetails").hidden = !c && r.value_by_year.length < 3;
     $("error").hidden = true;
     $("result").setAttribute("aria-busy", "false");
+    $("estimateLabel").textContent = "Get estimate";
+    $("estimateButton").disabled = false;
+    $("estimateButton").hidden = true;
+    updatePeek();
   }
 
   function drawChart(pts, year) {
@@ -111,9 +141,15 @@
     $("chart").setAttribute("aria-label", `Estimated price in lakh by model year, ${x0} to ${x1}`);
   }
 
-  function showError(msg) {
+  function showError(msg, canRetry = true) {
     $("error").textContent = msg; $("error").hidden = false;
+    $("resultContent").hidden = true;
+    $("resultEmpty").hidden = false;
+    $("resultLoading").hidden = true;
     $("result").setAttribute("aria-busy", "false");
+    $("estimateLabel").textContent = canRetry ? "Get estimate" : "Unavailable";
+    $("estimateButton").disabled = !canRetry;
+    $("estimateButton").hidden = !canRetry;
   }
 
   /* ---------- talking to the API ---------- */
@@ -121,6 +157,14 @@
     if (!opts || !activeModelId) return;
     const car = payload();
     const requestModelId = activeModelId;
+    const requestId = ++predictionRequest;
+    $("error").hidden = true;
+    $("estimateLabel").textContent = "Calculating…";
+    $("estimateButton").disabled = true;
+    $("estimateButton").hidden = true;
+    $("resultEmpty").hidden = true;
+    $("resultContent").hidden = true;
+    $("resultLoading").hidden = false;
     $("result").setAttribute("aria-busy", "true");
     if (ctl) ctl.abort(); ctl = new AbortController();
     try {
@@ -128,14 +172,13 @@
       const res = await fetch(API + "/api/predict?" + query, { method: "POST", signal: ctl.signal,
         headers: { "Content-Type": "application/json" }, body: JSON.stringify(car) });
       const data = await res.json();
-      if (requestModelId !== activeModelId) return;
+      if (requestId !== predictionRequest || requestModelId !== activeModelId) return;
       if (!res.ok) return showError(typeof data.detail === "string" ? data.detail : "Check the details you entered and try again.");
       render(data, car);
     } catch (e) {
       if (e.name !== "AbortError") showError("Couldn't reach the price service. Check your connection and try again.");
     }
   }
-  const schedule = () => { clearTimeout(timer); timer = setTimeout(estimate, 250); };
 
   async function loadOptions(modelId) {
     const query = new URLSearchParams({ model_id: modelId });
@@ -182,35 +225,40 @@
     if (!nextId || nextId === activeModelId) return;
     const previousId = activeModelId;
     activeModelId = nextId;
-    if (ctl) ctl.abort();
-    clearTimeout(timer);
+    clearEstimate();
     $("modelSelector").disabled = true;
-    $("result").setAttribute("aria-busy", "true");
+    $("estimateButton").disabled = true;
+    $("estimateButton").hidden = false;
+    $("estimateLabel").textContent = "Loading model…";
     try {
       await loadOptions(activeModelId);
-      await estimate();
     } catch (e) {
       activeModelId = previousId;
       $("modelSelector").value = previousId;
       showError("Couldn't load this model's car list. Try selecting it again.");
     } finally {
       $("modelSelector").disabled = false;
+      $("estimateLabel").textContent = "Get estimate";
+      $("estimateButton").disabled = false;
+      $("estimateButton").hidden = false;
     }
   }
 
   function bindFormEvents() {
-    $("brand").addEventListener("change", () => { fillModels(); schedule(); });
-    $("model").addEventListener("change", () => { fillYears(); schedule(); });
-    $("form").addEventListener("change", schedule);
+    $("brand").addEventListener("change", () => fillModels());
+    $("model").addEventListener("change", () => fillYears());
+    $("form").addEventListener("change", (event) => {
+      if (event.target.id !== "modelSelector") clearEstimate();
+    });
     $("km").addEventListener("input", () => {
       const d = $("km").value.replace(/[^\d]/g, "");
-      $("km").value = d ? Number(d).toLocaleString("en-IN") : ""; schedule();
+      $("km").value = d ? Number(d).toLocaleString("en-IN") : "";
+      clearEstimate();
     });
-    $("form").addEventListener("submit", (e) => e.preventDefault());
+    $("form").addEventListener("submit", (e) => { e.preventDefault(); estimate(); });
     $("peek").addEventListener("click", () => $("result").scrollIntoView({ behavior: "smooth" }));
-    // mobile: show the price bar while the sticker itself is off-screen
-    new IntersectionObserver(([en]) => { $("peek").hidden = en.isIntersecting || !$("priceUnit").textContent; })
-      .observe($("result"));
+    // Mobile: show the price bar after an estimate exists and the result is off-screen.
+    new IntersectionObserver(updatePeek).observe($("result"));
   }
 
   async function init() {
@@ -225,11 +273,11 @@
       $("modelSelector").value = activeModelId;
       await loadOptions(activeModelId);
     } catch (e) {
-      return showError("Couldn't load the available price models. Check the service and reload the page.");
+      return showError("Couldn't load the available price models. Check the service and reload the page.", false);
     }
+    $("estimateButton").disabled = false;
     $("modelSelector").addEventListener("change", switchModel);
     bindFormEvents();
-    estimate();
   }
   init();
 })();

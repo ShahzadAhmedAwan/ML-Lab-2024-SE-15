@@ -58,31 +58,46 @@
         <fieldset class="field" id="saleField"><legend>Sale type</legend><div class="seg" id="sale_type"></div></fieldset>
         <label class="field"><span>City</span><select id="city"></select></label>
       </div>
+      <button id="estimateButton" class="estimate-button" type="submit" disabled>
+        <span id="estimateLabel">Get estimate</span>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6"/></svg>
+      </button>
     </form>
 
-    <aside id="result" class="result-card" aria-live="polite" aria-busy="true">
-      <div class="result-top">
+    <aside id="result" class="result-card" aria-live="polite" aria-busy="false">
+      <div class="result-empty" id="resultEmpty">
+        <span class="result-empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 13.5 5.2 8a2 2 0 0 1 1.9-1.3h9.8A2 2 0 0 1 18.8 8l2.2 5.5v5h-2v-2H5v2H3v-5.5Zm2.1-1.4h13.8l-1.5-3.6a.5.5 0 0 0-.5-.3H7.1a.5.5 0 0 0-.5.3L5.1 12.1ZM6.5 14a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Zm11 0a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Z"/></svg></span>
+        <h3>Your estimate will appear here</h3>
+        <p>Choose your car details, then select <strong>Get estimate</strong>.</p>
+      </div>
+      <div class="result-loading" id="resultLoading" role="status" hidden>
+        <span class="loading-spinner" aria-hidden="true"></span>
+        <span>Calculating your estimate…</span>
+      </div>
+      <div id="resultContent" hidden>
+        <div class="result-top">
         <div class="result-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 13.5 5.2 8a2 2 0 0 1 1.9-1.3h9.8A2 2 0 0 1 18.8 8l2.2 5.5v5h-2v-2H5v2H3v-5.5Zm2.1-1.4h13.8l-1.5-3.6a.5.5 0 0 0-.5-.3H7.1a.5.5 0 0 0-.5.3L5.1 12.1ZM6.5 14a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Zm11 0a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Z"/></svg></div>
         <div><span class="result-kicker">Your estimated value</span><span id="carname" class="carname"></span></div>
       </div>
-      <div class="price"><span id="priceNum">–</span><span id="priceUnit" class="unit-label"></span></div>
-      <p class="pkr" id="pkr">&nbsp;</p>
-      <div id="warn" class="warn" hidden></div>
-      <div class="range" id="rangeBox" hidden>
-        <div class="range-title"><span>Typical range</span><span class="range-badge">Market</span></div>
-        <div class="track"><div class="band" id="band"></div><div class="mark" id="mark"></div></div>
-        <div class="range-labels"><span id="lowL"></span><span id="highL"></span></div>
-      </div>
-      <details class="result-details" id="resultDetails" hidden>
-        <summary>View market details <span aria-hidden="true">＋</span></summary>
-        <div class="details-content">
-          <div class="comps" id="comps" hidden></div>
-          <figure class="chart" id="chartBox" hidden>
-            <figcaption>Price by model year</figcaption>
-            <svg id="chart" viewBox="0 0 400 170" role="img" aria-label="Estimated price by model year"></svg>
-          </figure>
+        <div class="price"><span id="priceNum">–</span><span id="priceUnit" class="unit-label"></span></div>
+        <p class="pkr" id="pkr">&nbsp;</p>
+        <div id="warn" class="warn" hidden></div>
+        <div class="range" id="rangeBox" hidden>
+          <div class="range-title"><span>Typical range</span><span class="range-badge">Market</span></div>
+          <div class="track"><div class="band" id="band"></div><div class="mark" id="mark"></div></div>
+          <div class="range-labels"><span id="lowL"></span><span id="highL"></span></div>
         </div>
-      </details>
+        <details class="result-details" id="resultDetails" hidden>
+          <summary>View market details <span aria-hidden="true">＋</span></summary>
+          <div class="details-content">
+            <div class="comps" id="comps" hidden></div>
+            <figure class="chart" id="chartBox" hidden>
+              <figcaption>Price by model year</figcaption>
+              <svg id="chart" viewBox="0 0 400 170" role="img" aria-label="Estimated price by model year"></svg>
+            </figure>
+          </div>
+        </details>
+      </div>
       <p class="error" id="error" role="alert" hidden></p>
     </aside>
   </div>

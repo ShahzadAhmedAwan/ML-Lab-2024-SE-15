@@ -37,6 +37,7 @@
 
 - Switch between the available listings datasets.
 - Load valid brands, models, years, and form options for each dataset.
+- Request a prediction with **Get estimate**; changing fields alone does not send a prediction.
 - Estimate a car’s price in lakh/crore PKR.
 - Expand market details to view comparable listings and the model-year trend when available.
 
@@ -58,7 +59,7 @@
 2. **Train and evaluate** — `ml/train.py` fits the scikit-learn pipeline and evaluates it with a holdout set and five-fold cross-validation.
 3. **Save the model** — Joblib and JSON save the estimator and metadata; `ads.csv.gz` keeps the listing data used for market comparisons.
 4. **Load the API** — FastAPI loads complete bundles at startup. Normal app use does not retrain the model.
-5. **Return the estimate** — the frontend posts car details to `/api/predict` and renders the response.
+5. **Return the estimate** — after the user selects **Get estimate**, the frontend posts car details to `/api/predict` and renders the response.
 
 ## Project structure
 
