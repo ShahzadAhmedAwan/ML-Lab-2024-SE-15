@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaari Rate — Find your car's value</title>
+<meta name="description" content="Get a used car price estimate for Pakistan. Compare your car with local listings.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="Gaari Rate home"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span>Gaari<span class="brand-light">Rate</span></span></a>
+  <span class="market-tag"><i></i> Pakistan used car market</span>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-copy">
+      <span class="eyebrow">A better way to buy and sell</span>
+      <h1 id="heroTitle">Know what your car is worth.</h1>
+      <p>Get a price estimate based on cars listed in Pakistan.</p>
+    </div>
+    <div class="hero-photo" role="img" aria-label="Car on a mountain road">
+      <span class="photo-caption"><span class="photo-dot"></span> Made for Pakistan</span>
+    </div>
+  </section>
+
+  <div class="section-heading">
+    <div><span class="eyebrow">Your car</span><h2>Tell us about it</h2></div>
+  </div>
+
+  <div class="layout">
+    <form id="form" class="panel" autocomplete="off" novalidate>
+      <div class="form-intro">
+        <span class="form-step">01</span>
+        <div class="form-intro-copy"><h3>Vehicle details</h3><p>Choose the closest match for your car.</p></div>
+        <label class="market-select" for="modelSelector"><span>Market listings</span><select id="modelSelector"></select></label>
+      </div>
+      <div class="form-row">
+        <label class="field"><span>Make</span><select id="brand"></select></label>
+        <label class="field"><span>Model</span><select id="model"></select></label>
+      </div>
+      <div class="form-row">
+        <label class="field"><span>Year</span><select id="year"></select></label>
+        <label class="field"><span>Mileage <span class="optional">(optional)</span></span>
+          <span class="unit"><input id="km" type="text" inputmode="numeric" placeholder="e.g. 85,000" aria-label="Mileage in kilometres"><em>km</em></span>
+        </label>
+      </div>
+      <div class="form-row form-row-options">
+        <label class="field"><span>Fuel type</span><select id="fuel"></select></label>
+        <fieldset class="field"><legend>Condition</legend><div class="seg" id="condition"></div></fieldset>
+      </div>
+      <div class="form-row form-row-options">
+        <fieldset class="field" id="saleField"><legend>Sale type</legend><div class="seg" id="sale_type"></div></fieldset>
+        <label class="field"><span>City</span><select id="city"></select></label>
+      </div>
+    </form>
+
+    <aside id="result" class="result-card" aria-live="polite" aria-busy="true">
+      <div class="result-top">
+        <div class="result-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 13.5 5.2 8a2 2 0 0 1 1.9-1.3h9.8A2 2 0 0 1 18.8 8l2.2 5.5v5h-2v-2H5v2H3v-5.5Zm2.1-1.4h13.8l-1.5-3.6a.5.5 0 0 0-.5-.3H7.1a.5.5 0 0 0-.5.3L5.1 12.1ZM6.5 14a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Zm11 0a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Z"/></svg></div>
+        <div><span class="result-kicker">Your estimated value</span><span id="carname" class="carname"></span></div>
+      </div>
+      <div class="price"><span id="priceNum">–</span><span id="priceUnit" class="unit-label"></span></div>
+      <p class="pkr" id="pkr">&nbsp;</p>
+      <div id="warn" class="warn" hidden></div>
+      <div class="range" id="rangeBox" hidden>
+        <div class="range-title"><span>Typical range</span><span class="range-badge">Market</span></div>
+        <div class="track"><div class="band" id="band"></div><div class="mark" id="mark"></div></div>
+        <div class="range-labels"><span id="lowL"></span><span id="highL"></span></div>
+      </div>
+      <details class="result-details" id="resultDetails" hidden>
+        <summary>View market details <span aria-hidden="true">＋</span></summary>
+        <div class="details-content">
+          <div class="comps" id="comps" hidden></div>
+          <figure class="chart" id="chartBox" hidden>
+            <figcaption>Price by model year</figcaption>
+            <svg id="chart" viewBox="0 0 400 170" role="img" aria-label="Estimated price by model year"></svg>
+          </figure>
+        </div>
+      </details>
+      <p class="error" id="error" role="alert" hidden></p>
+    </aside>
+  </div>
+</main>
+
+<button id="peek" class="peek" type="button" hidden><span id="peekText"></span><span>View estimate</span></button>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1798 @@
+{
+  "artifact_id": "ab1467688ca7af22-2026-12-03T12:30:06+00:00",
+  "dataset_name": "pakwheels_2026",
+  "display_name": "PakWheels 2026",
+  "source_file": "pakwheels_used_cars_2026_project_schema_cleaned.csv",
+  "model_type": "sklearn.linear_model.LinearRegression",
+  "target": "natural_log_of_price_lakh",
+  "brands": [
+    {
+      "name": "Toyota",
+      "n": 2305,
+      "models": [
+        {
+          "name": "Corolla GLi 1.3 VVTi",
+          "n": 198,
+          "year_min": 2008,
+          "year_max": 2019
+        },
+        {
+          "name": "Vitz F 1.0",
+          "n": 129,
+          "year_min": 2005,
+          "year_max": 2018
+        },
+        {
+          "name": "Corolla XLi VVTi",
+          "n": 127,
+          "year_min": 2008,
+          "year_max": 2020
+        },
+        {
+          "name": "Corolla Altis Automatic 1.6",
+          "n": 124,
+          "year_min": 2014,
+          "year_max": 2021
+        },
+        {
+          "name": "Corolla Altis Grande CVT-i 1.8",
+          "n": 92,
+          "year_min": 2014,
+          "year_max": 2020
+        },
+        {
+          "name": "Corolla GLi Automatic 1.3 VVTi",
+          "n": 90,
+          "year_min": 2014,
+          "year_max": 2020
+        },
+        {
+          "name": "Raize Z",
+          "n": 84,
+          "year_min": 2019,
+          "year_max": 2021
+        },
+        {
+          "name": "Yaris ATIV X CVT 1.5",
+          "n": 57,
+          "year_min": 2020,
+          "year_max": 2023
+        },
+        {
+          "name": "Corolla Altis Grande X CVT-i 1.8 Black Interior",
+          "n": 52,
+          "year_min": 2021,
+          "year_max": 2026
+        },
+        {
+          "name": "Prado TX L Package 2.7",
+          "n": 49,
+          "year_min": 2010,
+          "year_max": 2022
+        },
+        {
+          "name": "Land Cruiser ZX",
+          "n": 46,
+          "year_min": 2010,
+          "year_max": 2020
+        },
+        {
+          "name": "Yaris Hatchback X",
+          "n": 43,
+          "year_min": 2020,
+          "year_max": 2023
+        },
+        {
+          "name": "Corolla 9th (E120) Generation XLi",
+          "n": 41,
+          "year_min": 2004,
+          "year_max": 2008
+        },
+        {
+          "name": "Corolla Altis X Automatic 1.6",
+          "n": 40,
+          "year_min": 2021,
+          "year_max": 2022
+        },
+        {
+          "name": "Corolla Altis Grande X CVT-i 1.8 Beige Interior",
+          "n": 39,
+          "year_min": 2021,
+          "year_max": 2024
+        },
+        {
+          "name": "Aqua S",
+          "n": 38,
+          "year_min": 2012,
+          "year_max": 2018
+        },
+        {
+          "name": "Yaris GLI CVT 1.3",
+          "n": 38,
+          "year_min": 2021,
+          "year_max": 2026
+        },
+        {
+          "name": "Hilux Revo V Automatic 2.8",
+          "n": 36,
+          "year_min": 2018,
+          "year_max": 2023
+        },
+        {
+          "name": "Prado TX 2.7",
+          "n": 36,
+          "year_min": 2010,
+          "year_max": 2021
+        },
+        {
+          "name": "Yaris ATIV CVT 1.3",
+          "n": 36,
+          "year_min": 2020,
+          "year_max": 2023
+        },
+        {
+          "name": "Corolla",
+          "n": 35,
+          "year_min": 1982,
+          "year_max": 2007
+        },
+        {
+          "name": "Fortuner 2.7 VVTi",
+          "n": 35,
+          "year_min": 2013,
+          "year_max": 2019
+        },
+        {
+          "name": "Corolla Altis 1.6 X CVT-i",
+          "n": 32,
+          "year_min": 2022,
+          "year_max": 2026
+        },
+        {
+          "name": "Passo X",
+          "n": 29,
+          "year_min": 2007,
+          "year_max": 2016
+        },
+        {
+          "name": "Fortuner 2.8 Sigma 4",
+          "n": 27,
+          "year_min": 2018,
+          "year_max": 2022
+        },
+        {
+          "name": "Land Cruiser ZX Gasoline 3.5L",
+          "n": 24,
+          "year_min": 2023,
+          "year_max": 2023
+        },
+        {
+          "name": "Raize G",
+          "n": 24,
+          "year_min": 2020,
+          "year_max": 2021
+        },
+        {
+          "name": "Yaris GLI MT 1.3",
+          "n": 23,
+          "year_min": 2020,
+          "year_max": 2022
+        },
+        {
+          "name": "Corolla Cross 1.8 HEV X",
+          "n": 21,
+          "year_min": 2024,
+          "year_max": 2026
+        },
+        {
+          "name": "Corolla 9th (E120) Generation GLi 1.3",
+          "n": 20,
+          "year_min": 2004,
+          "year_max": 2007
+        },
+        {
+          "name": "Corolla GLi Automatic 1.6 VVTi",
+          "n": 20,
+          "year_min": 2012,
+          "year_max": 2014
+        },
+        {
+          "name": "Passo",
+          "n": 18,
+          "year_min": 2014,
+          "year_max": 2014
+        },
+        {
+          "name": "Prius S 1.8",
+          "n": 18,
+          "year_min": 2010,
+          "year_max": 2014
+        },
+        {
+          "name": "Vitz FL 1.0",
+          "n": 18,
+          "year_min": 1999,
+          "year_max": 2002
+        },
+        {
+          "name": "Corolla 8th (E110) Generation XE",
+          "n": 17,
+          "year_min": 1996,
+          "year_max": 2001
+        },
+        {
+          "name": "Corolla Altis 1.6 X CVT-i Special Edition",
+          "n": 16,
+          "year_min": 2022,
+          "year_max": 2023
+        },
+        {
+          "name": "Corolla Altis X Automatic 1.6 Special Edition",
+          "n": 16,
+          "year_min": 2021,
+          "year_max": 2022
+        },
+        {
+          "name": "Land Cruiser",
+          "n": 16,
+          "year_min": 1984,
+          "year_max": 1984
+        },
+        {
+          "name": "Passo G 1.0",
+          "n": 16,
+          "year_min": 2006,
+          "year_max": 2007
+        },
+        {
+          "name": "Passo X L Package",
+          "n": 16,
+          "year_min": 2012,
+          "year_max": 2022
+        },
+        {
+          "name": "Prius S 1.5",
+          "n": 16,
+          "year_min": 2010,
+          "year_max": 2011
+        },
+        {
+          "name": "Land Cruiser AX",
+          "n": 15,
+          "year_min": 2013,
+          "year_max": 2018
+        },
+        {
+          "name": "Passo Plus Hana C",
+          "n": 15,
+          "year_min": 2012,
+          "year_max": 2015
+        },
+        {
+          "name": "Yaris Hatchback G 1.0",
+          "n": 15,
+          "year_min": 2020,
+          "year_max": 2023
+        },
+        {
+          "name": "C-HR G-LED",
+          "n": 14,
+          "year_min": 2017,
+          "year_max": 2019
+        },
+        {
+          "name": "Corolla 9th (E120) Generation SE Saloon Automatic",
+          "n": 14,
+          "year_min": 2002,
+          "year_max": 2005
+        },
+        {
+          "name": "Passo X L Package S",
+          "n": 14,
+          "year_min": 2017,
+          "year_max": 2022
+        },
+        {
+          "name": "Vitz",
+          "n": 14,
+          "year_min": 1999,
+          "year_max": 2017
+        },
+        {
+          "name": "Vitz F M Package 1.0",
+          "n": 14,
+          "year_min": 2015,
+          "year_max": 2016
+        },
+        {
+          "name": "Corolla Altis SR Cruisetronic 1.6",
+          "n": 13,
+          "year_min": 2011,
+          "year_max": 2013
+        },
+        {
+          "name": "Corolla Altis SR Cruisetronic 1.8",
+          "n": 13,
+          "year_min": 2009,
+          "year_max": 2010
+        },
+        {
+          "name": "Corolla XLi VVTi Limited Edition",
+          "n": 13,
+          "year_min": 2012,
+          "year_max": 2014
+        },
+        {
+          "name": "Fortuner 2.7 V",
+          "n": 13,
+          "year_min": 2021,
+          "year_max": 2022
+        },
+        {
+          "name": "Hilux Revo GR-S",
+          "n": 13,
+          "year_min": 2023,
+          "year_max": 2026
+        },
+        {
+          "name": "Prado 2nd (J90) Generation TX 2.7",
+          "n": 13,
+          "year_min": 2012,
+          "year_max": 2021
+        },
+        {
+          "name": "Prado TX Limited 2.7",
+          "n": 13,
+          "year_min": 2021,
+          "year_max": 2021
+        },
+        {
+          "name": "Raize XS",
+          "n": 13,
+          "year_min": 2021,
+          "year_max": 2021
+        },
+        {
+          "name": "Aqua S LED Soft Leather Selection",
+          "n": 12,
+          "year_min": 2014,
+          "year_max": 2015
+        },
+        {
+          "name": "Corolla GLi 1.3 VVTi Special Edition",
+          "n": 12,
+          "year_min": 2017,
+          "year_max": 2018
+        },
+        {
+          "name": "Fortuner Legender",
+          "n": 12,
+          "year_min": 2022,
+          "year_max": 2022
+        },
+        {
+          "name": "Hilux Revo Rocco",
+          "n": 12,
+          "year_min": 2022,
+          "year_max": 2023
+        },
+        {
+          "name": "Land Cruiser AX G Selection",
+          "n": 12,
+          "year_min": 2016,
+          "year_max": 2016
+        },
+        {
+          "name": "Passo X G Package",
+          "n": 12,
+          "year_min": 2015,
+          "year_max": 2018
+        },
+        {
+          "name": "Yaris ATIV MT 1.3",
+          "n": 12,
+          "year_min": 2021,
+          "year_max": 2021
+        },
+        {
+          "name": "Aqua G",
+          "n": 11,
+          "year_min": 2014,
+          "year_max": 2014
+        },
+        {
+          "name": "Aqua G LED Soft Leather Selection",
+          "n": 11,
+          "year_min": 2015,
+          "year_max": 2018
+        },
+        {
+          "name": "Corolla 9th (E120) Generation 2.0D",
+          "n": 11,
+          "year_min": 2006,
+          "year_max": 2006
+        },
+        {
+          "name": "Corolla Altis CVT-i 1.8",
+          "n": 11,
+          "year_min": 2014,
+          "year_max": 2020
+        },
+        {
+          "name": "Corolla Axio X 1.5",
+          "n": 11,
+          "year_min": 2007,
+          "year_max": 2007
+        },
+        {
+          "name": "Corolla XLi Automatic",
+          "n": 11,
+          "year_min": 2019,
+          "year_max": 2019
+        },
+        {
+          "name": "Mark X 250G",
+          "n": 11,
+          "year_min": 2005,
+          "year_max": 2006
+        },
+        {
+          "name": "Platz F 1.0",
+          "n": 11,
+          "year_min": 2003,
+          "year_max": 2004
+        },
+        {
+          "name": "Vitz F 1.3",
+          "n": 11,
+          "year_min": 2007,
+          "year_max": 2007
+        },
+        {
+          "name": "Vitz F Safety 1.0",
+          "n": 11,
+          "year_min": 2017,
+          "year_max": 2018
+        },
+        {
+          "name": "Aqua",
+          "n": 10,
+          "year_min": 2013,
+          "year_max": 2023
+        },
+        {
+          "name": "Corolla Altis Cruisetronic 1.6",
+          "n": 10,
+          "year_min": 2012,
+          "year_max": 2014
+        },
+        {
+          "name": "Hilux D-4D Automatic",
+          "n": 10,
+          "year_min": 2012,
+          "year_max": 2012
+        },
+        {
+          "name": "Prius",
+          "n": 10,
+          "year_min": 2010,
+          "year_max": 2010
+        }
+      ]
+    },
+    {
+      "name": "Suzuki",
+      "n": 2183,
+      "models": [
+        {
+          "name": "Alto VXR",
+          "n": 209,
+          "year_min": 2002,
+          "year_max": 2025
+        },
+        {
+          "name": "Cultus VXR",
+          "n": 170,
+          "year_min": 2000,
+          "year_max": 2022
+        },
+        {
+          "name": "Wagon R VXL",
+          "n": 142,
+          "year_min": 2015,
+          "year_max": 2022
+        },
+        {
+          "name": "Mehran VXR Euro II",
+          "n": 138,
+          "year_min": 2012,
+          "year_max": 2019
+        },
+        {
+          "name": "Mehran VXR",
+          "n": 125,
+          "year_min": 1990,
+          "year_max": 2012
+        },
+        {
+          "name": "Mehran VX",
+          "n": 116,
+          "year_min": 1990,
+          "year_max": 2012
+        },
+        {
+          "name": "Cultus VXL",
+          "n": 87,
+          "year_min": 2004,
+          "year_max": 2022
+        },
+        {
+          "name": "Alto VXL AGS",
+          "n": 81,
+          "year_min": 2019,
+          "year_max": 2025
+        },
+        {
+          "name": "Swift DLX 1.3",
+          "n": 76,
+          "year_min": 2010,
+          "year_max": 2017
+        },
+        {
+          "name": "Cultus EURO II",
+          "n": 73,
+          "year_min": 2012,
+          "year_max": 2016
+        },
+        {
+          "name": "Cultus VXRi",
+          "n": 68,
+          "year_min": 2007,
+          "year_max": 2015
+        },
+        {
+          "name": "Wagon R VXR",
+          "n": 68,
+          "year_min": 2014,
+          "year_max": 2022
+        },
+        {
+          "name": "Mehran VX Euro II",
+          "n": 58,
+          "year_min": 2012,
+          "year_max": 2019
+        },
+        {
+          "name": "Swift GLX CVT",
+          "n": 51,
+          "year_min": 2022,
+          "year_max": 2026
+        },
+        {
+          "name": "Bolan VX Euro II",
+          "n": 44,
+          "year_min": 2013,
+          "year_max": 2022
+        },
+        {
+          "name": "Cultus Limited Edition",
+          "n": 36,
+          "year_min": 2015,
+          "year_max": 2017
+        },
+        {
+          "name": "Cultus Auto Gear Shift",
+          "n": 28,
+          "year_min": 2018,
+          "year_max": 2023
+        },
+        {
+          "name": "Baleno JXR",
+          "n": 26,
+          "year_min": 2003,
+          "year_max": 2005
+        },
+        {
+          "name": "Khyber GA",
+          "n": 26,
+          "year_min": 1992,
+          "year_max": 1997
+        },
+        {
+          "name": "Swift DLX 1.3 Navigation",
+          "n": 25,
+          "year_min": 2017,
+          "year_max": 2020
+        },
+        {
+          "name": "Swift DLX Automatic 1.3 Navigation",
+          "n": 25,
+          "year_min": 2017,
+          "year_max": 2021
+        },
+        {
+          "name": "Alto",
+          "n": 24,
+          "year_min": 2007,
+          "year_max": 2023
+        },
+        {
+          "name": "Liana RXi",
+          "n": 24,
+          "year_min": 2006,
+          "year_max": 2009
+        },
+        {
+          "name": "Alto VXR Upgraded",
+          "n": 23,
+          "year_min": 2025,
+          "year_max": 2026
+        },
+        {
+          "name": "Alto VXR (CNG)",
+          "n": 22,
+          "year_min": 2006,
+          "year_max": 2012
+        },
+        {
+          "name": "Bolan VX",
+          "n": 22,
+          "year_min": 2007,
+          "year_max": 2009
+        },
+        {
+          "name": "Mehran VX (CNG)",
+          "n": 22,
+          "year_min": 2010,
+          "year_max": 2011
+        },
+        {
+          "name": "Alto VX",
+          "n": 20,
+          "year_min": 2020,
+          "year_max": 2024
+        },
+        {
+          "name": "Cultus VXLi",
+          "n": 20,
+          "year_min": 2007,
+          "year_max": 2010
+        },
+        {
+          "name": "Swift DLX Automatic 1.3",
+          "n": 20,
+          "year_min": 2012,
+          "year_max": 2016
+        },
+        {
+          "name": "Khyber",
+          "n": 19,
+          "year_min": 1992,
+          "year_max": 1996
+        },
+        {
+          "name": "Wagon R FX",
+          "n": 19,
+          "year_min": 2015,
+          "year_max": 2023
+        },
+        {
+          "name": "FX GA",
+          "n": 18,
+          "year_min": 1984,
+          "year_max": 1988
+        },
+        {
+          "name": "Wagon R",
+          "n": 18,
+          "year_min": 2014,
+          "year_max": 2018
+        },
+        {
+          "name": "Wagon R AGS",
+          "n": 18,
+          "year_min": 2020,
+          "year_max": 2022
+        },
+        {
+          "name": "Swift GL CVT",
+          "n": 17,
+          "year_min": 2022,
+          "year_max": 2024
+        },
+        {
+          "name": "Cultus",
+          "n": 16,
+          "year_min": 2006,
+          "year_max": 2006
+        },
+        {
+          "name": "Margalla GL",
+          "n": 16,
+          "year_min": 1994,
+          "year_max": 1997
+        },
+        {
+          "name": "Mehran",
+          "n": 16,
+          "year_min": 1989,
+          "year_max": 2026
+        },
+        {
+          "name": "Mehran VXR (CNG)",
+          "n": 16,
+          "year_min": 2005,
+          "year_max": 2008
+        },
+        {
+          "name": "Ravi Euro II",
+          "n": 16,
+          "year_min": 2015,
+          "year_max": 2015
+        },
+        {
+          "name": "Swift DX 1.3",
+          "n": 16,
+          "year_min": 2011,
+          "year_max": 2013
+        },
+        {
+          "name": "Alto VXL AGS Upgraded",
+          "n": 15,
+          "year_min": 2025,
+          "year_max": 2026
+        },
+        {
+          "name": "Cultus VXR (CNG)",
+          "n": 14,
+          "year_min": 2003,
+          "year_max": 2007
+        },
+        {
+          "name": "Cultus VXRi (CNG)",
+          "n": 14,
+          "year_min": 2007,
+          "year_max": 2012
+        },
+        {
+          "name": "Wagon R Hybrid FX",
+          "n": 13,
+          "year_min": 2022,
+          "year_max": 2022
+        },
+        {
+          "name": "Alto L Upgrade",
+          "n": 11,
+          "year_min": 2022,
+          "year_max": 2023
+        },
+        {
+          "name": "Liana LXi",
+          "n": 11,
+          "year_min": 2006,
+          "year_max": 2007
+        },
+        {
+          "name": "Wagon R Hybrid FZ",
+          "n": 11,
+          "year_min": 2022,
+          "year_max": 2022
+        },
+        {
+          "name": "Alto E",
+          "n": 10,
+          "year_min": 2011,
+          "year_max": 2011
+        },
+        {
+          "name": "Wagon R FX Limited",
+          "n": 10,
+          "year_min": 2015,
+          "year_max": 2015
+        }
+      ]
+    },
+    {
+      "name": "Honda",
+      "n": 1778,
+      "models": [
+        {
+          "name": "Civic Oriel 1.8 i-VTEC CVT",
+          "n": 234,
+          "year_min": 2016,
+          "year_max": 2022
+        },
+        {
+          "name": "City 5th (GM2) Generation 1.3 i-VTEC",
+          "n": 202,
+          "year_min": 2009,
+          "year_max": 2021
+        },
+        {
+          "name": "City 5th (GM2) Generation 1.3 i-VTEC Prosmatec",
+          "n": 126,
+          "year_min": 2009,
+          "year_max": 2021
+        },
+        {
+          "name": "Civic 8th (FD) Generation VTi Oriel Prosmatec 1.8 i-VTEC",
+          "n": 104,
+          "year_min": 2007,
+          "year_max": 2016
+        },
+        {
+          "name": "City 6th (GM4) Generation 1.2L CVT",
+          "n": 84,
+          "year_min": 2021,
+          "year_max": 2026
+        },
+        {
+          "name": "City i-DSI",
+          "n": 75,
+          "year_min": 2004,
+          "year_max": 2008
+        },
+        {
+          "name": "BR-V i-VTEC S",
+          "n": 74,
+          "year_min": 2017,
+          "year_max": 2022
+        },
+        {
+          "name": "City 5th (GM2) Generation Aspire Prosmatec 1.5 i-VTEC",
+          "n": 60,
+          "year_min": 2014,
+          "year_max": 2021
+        },
+        {
+          "name": "Civic 9th (FB) Generation VTi Oriel Prosmatec 1.8 i-VTEC",
+          "n": 54,
+          "year_min": 2012,
+          "year_max": 2016
+        },
+        {
+          "name": "City 6th (GM4) Generation 1.5L ASPIRE CVT",
+          "n": 47,
+          "year_min": 2021,
+          "year_max": 2026
+        },
+        {
+          "name": "Civic 1.8 i-VTEC CVT",
+          "n": 44,
+          "year_min": 2016,
+          "year_max": 2021
+        },
+        {
+          "name": "Civic 9th (FB) Generation VTi Prosmatec 1.8 i-VTEC",
+          "n": 37,
+          "year_min": 2012,
+          "year_max": 2015
+        },
+        {
+          "name": "Vezel Hybrid Z",
+          "n": 37,
+          "year_min": 2014,
+          "year_max": 2016
+        },
+        {
+          "name": "City 5th (GM2) Generation Aspire 1.5 i-VTEC",
+          "n": 36,
+          "year_min": 2013,
+          "year_max": 2018
+        },
+        {
+          "name": "City EXi",
+          "n": 35,
+          "year_min": 1997,
+          "year_max": 2002
+        },
+        {
+          "name": "Civic 9th (FB) Generation Oriel Prosmatec UG",
+          "n": 35,
+          "year_min": 2012,
+          "year_max": 2016
+        },
+        {
+          "name": "Civic 8th (FD) Generation VTi Oriel 1.8 i-VTEC",
+          "n": 33,
+          "year_min": 2007,
+          "year_max": 2012
+        },
+        {
+          "name": "Civic 11th (FE) Generation Oriel",
+          "n": 30,
+          "year_min": 2022,
+          "year_max": 2026
+        },
+        {
+          "name": "City i-DSI Vario",
+          "n": 29,
+          "year_min": 2004,
+          "year_max": 2008
+        },
+        {
+          "name": "Civic",
+          "n": 29,
+          "year_min": 2005,
+          "year_max": 2008
+        },
+        {
+          "name": "City 5th (GM2) Generation Aspire Prosmatec 1.3 i-VTEC",
+          "n": 26,
+          "year_min": 2013,
+          "year_max": 2017
+        },
+        {
+          "name": "Civic Turbo 1.5 VTEC CVT",
+          "n": 26,
+          "year_min": 2016,
+          "year_max": 2017
+        },
+        {
+          "name": "Civic 11th (FE) Generation RS",
+          "n": 25,
+          "year_min": 2022,
+          "year_max": 2026
+        },
+        {
+          "name": "Civic 7th Generation (Facelift) EXi",
+          "n": 22,
+          "year_min": 2004,
+          "year_max": 2006
+        },
+        {
+          "name": "Civic 8th (FD) Generation VTi Prosmatec 1.8 i-VTEC",
+          "n": 22,
+          "year_min": 2007,
+          "year_max": 2011
+        },
+        {
+          "name": "City 5th (GM2) Generation Aspire 1.3 i-VTEC",
+          "n": 21,
+          "year_min": 2015,
+          "year_max": 2017
+        },
+        {
+          "name": "Civic 1.5 RS Turbo",
+          "n": 21,
+          "year_min": 2019,
+          "year_max": 2022
+        },
+        {
+          "name": "HR-V VTi-S",
+          "n": 20,
+          "year_min": 2022,
+          "year_max": 2025
+        },
+        {
+          "name": "Vezel Hybrid Z Honda Sensing",
+          "n": 20,
+          "year_min": 2016,
+          "year_max": 2018
+        },
+        {
+          "name": "Civic 7th Generation (Facelift) VTi Oriel Prosmatec 1.6",
+          "n": 18,
+          "year_min": 2004,
+          "year_max": 2006
+        },
+        {
+          "name": "Civic 6th (EJ) Generation EXi",
+          "n": 16,
+          "year_min": 1997,
+          "year_max": 2005
+        },
+        {
+          "name": "N Wgn G",
+          "n": 15,
+          "year_min": 2014,
+          "year_max": 2023
+        },
+        {
+          "name": "Vezel Hybrid RS Honda Sensing",
+          "n": 15,
+          "year_min": 2016,
+          "year_max": 2019
+        },
+        {
+          "name": "City",
+          "n": 13,
+          "year_min": 1999,
+          "year_max": 2011
+        },
+        {
+          "name": "Civic 7th Generation (Facelift) EXi Prosmatec",
+          "n": 13,
+          "year_min": 2005,
+          "year_max": 2006
+        },
+        {
+          "name": "Civic 8th (FD) Generation VTi 1.8 i-VTEC",
+          "n": 13,
+          "year_min": 2007,
+          "year_max": 2010
+        },
+        {
+          "name": "Civic VTi Prosmatec 1.6",
+          "n": 13,
+          "year_min": 2002,
+          "year_max": 2004
+        },
+        {
+          "name": "Civic 5th (EG) Generation EX",
+          "n": 12,
+          "year_min": 1995,
+          "year_max": 1995
+        },
+        {
+          "name": "Civic VTi Oriel 1.6",
+          "n": 12,
+          "year_min": 2000,
+          "year_max": 2002
+        },
+        {
+          "name": "City 6th (GM4) Generation 1.2L M/T",
+          "n": 10,
+          "year_min": 2021,
+          "year_max": 2021
+        },
+        {
+          "name": "Civic EXi",
+          "n": 10,
+          "year_min": 2000,
+          "year_max": 2001
+        },
+        {
+          "name": "Civic EXi Prosmatec",
+          "n": 10,
+          "year_min": 2005,
+          "year_max": 2005
+        }
+      ]
+    },
+    {
+      "name": "KIA",
+      "n": 364,
+      "models": [
+        {
+          "name": "Sportage AWD",
+          "n": 96,
+          "year_min": 2019,
+          "year_max": 2024
+        },
+        {
+          "name": "Sportage FWD",
+          "n": 76,
+          "year_min": 2019,
+          "year_max": 2024
+        },
+        {
+          "name": "Picanto 1.0 AT",
+          "n": 63,
+          "year_min": 2020,
+          "year_max": 2025
+        },
+        {
+          "name": "Stonic EX+",
+          "n": 37,
+          "year_min": 2022,
+          "year_max": 2026
+        },
+        {
+          "name": "Picanto 1.0 MT",
+          "n": 30,
+          "year_min": 2020,
+          "year_max": 2023
+        },
+        {
+          "name": "Sportage Alpha",
+          "n": 23,
+          "year_min": 2020,
+          "year_max": 2023
+        },
+        {
+          "name": "Sorento 3.5 FWD",
+          "n": 15,
+          "year_min": 2021,
+          "year_max": 2022
+        },
+        {
+          "name": "Sorento 2.4 FWD",
+          "n": 13,
+          "year_min": 2021,
+          "year_max": 2024
+        },
+        {
+          "name": "Sportage L HEV",
+          "n": 11,
+          "year_min": 2025,
+          "year_max": 2025
+        }
+      ]
+    },
+    {
+      "name": "Hyundai",
+      "n": 243,
+      "models": [
+        {
+          "name": "Tucson AWD A/T Ultimate",
+          "n": 61,
+          "year_min": 2020,
+          "year_max": 2024
+        },
+        {
+          "name": "Sonata 2.5",
+          "n": 45,
+          "year_min": 2021,
+          "year_max": 2026
+        },
+        {
+          "name": "Elantra GLS",
+          "n": 35,
+          "year_min": 2021,
+          "year_max": 2024
+        },
+        {
+          "name": "Santro Club",
+          "n": 32,
+          "year_min": 2003,
+          "year_max": 2007
+        },
+        {
+          "name": "Tucson FWD A/T GLS Sport",
+          "n": 28,
+          "year_min": 2020,
+          "year_max": 2024
+        },
+        {
+          "name": "Santa Fe Signature",
+          "n": 14,
+          "year_min": 2024,
+          "year_max": 2026
+        },
+        {
+          "name": "Santro Exec",
+          "n": 14,
+          "year_min": 2004,
+          "year_max": 2005
+        },
+        {
+          "name": "Tucson Hybrid Signature",
+          "n": 14,
+          "year_min": 2025,
+          "year_max": 2026
+        }
+      ]
+    },
+    {
+      "name": "Daihatsu",
+      "n": 229,
+      "models": [
+        {
+          "name": "Mira X",
+          "n": 27,
+          "year_min": 2013,
+          "year_max": 2015
+        },
+        {
+          "name": "Cuore CX",
+          "n": 25,
+          "year_min": 2002,
+          "year_max": 2010
+        },
+        {
+          "name": "Cuore CX Eco",
+          "n": 25,
+          "year_min": 2005,
+          "year_max": 2010
+        },
+        {
+          "name": "Mira X SA lll",
+          "n": 25,
+          "year_min": 2018,
+          "year_max": 2023
+        },
+        {
+          "name": "Mira L",
+          "n": 21,
+          "year_min": 2014,
+          "year_max": 2023
+        },
+        {
+          "name": "Cuore CX Automatic",
+          "n": 15,
+          "year_min": 2005,
+          "year_max": 2008
+        },
+        {
+          "name": "Mira ES",
+          "n": 15,
+          "year_min": 2012,
+          "year_max": 2014
+        },
+        {
+          "name": "Mira L SA III",
+          "n": 15,
+          "year_min": 2023,
+          "year_max": 2023
+        },
+        {
+          "name": "Mira",
+          "n": 14,
+          "year_min": 2023,
+          "year_max": 2023
+        },
+        {
+          "name": "Rocky G",
+          "n": 13,
+          "year_min": 2019,
+          "year_max": 2021
+        },
+        {
+          "name": "Mira G SA III",
+          "n": 12,
+          "year_min": 2018,
+          "year_max": 2022
+        },
+        {
+          "name": "Cuore CL",
+          "n": 11,
+          "year_min": 2007,
+          "year_max": 2007
+        },
+        {
+          "name": "Rocky Premium G",
+          "n": 11,
+          "year_min": 2020,
+          "year_max": 2020
+        }
+      ]
+    },
+    {
+      "name": "Haval",
+      "n": 154,
+      "models": [
+        {
+          "name": "H6 1.5T",
+          "n": 54,
+          "year_min": 2022,
+          "year_max": 2026
+        },
+        {
+          "name": "H6 HEV",
+          "n": 45,
+          "year_min": 2023,
+          "year_max": 2026
+        },
+        {
+          "name": "Jolion HEV",
+          "n": 16,
+          "year_min": 2024,
+          "year_max": 2025
+        },
+        {
+          "name": "Jolion 1.5T",
+          "n": 15,
+          "year_min": 2021,
+          "year_max": 2025
+        },
+        {
+          "name": "H6 PHEV",
+          "n": 14,
+          "year_min": 2025,
+          "year_max": 2026
+        },
+        {
+          "name": "H6 2.0T AWD",
+          "n": 10,
+          "year_min": 2023,
+          "year_max": 2024
+        }
+      ]
+    },
+    {
+      "name": "Changan",
+      "n": 137,
+      "models": [
+        {
+          "name": "Oshan X7 FutureSense",
+          "n": 38,
+          "year_min": 2022,
+          "year_max": 2025
+        },
+        {
+          "name": "Alsvin 1.5L DCT Lumiere",
+          "n": 36,
+          "year_min": 2021,
+          "year_max": 2022
+        },
+        {
+          "name": "Karvaan Plus",
+          "n": 22,
+          "year_min": 2020,
+          "year_max": 2022
+        },
+        {
+          "name": "Oshan X7 Comfort",
+          "n": 17,
+          "year_min": 2022,
+          "year_max": 2026
+        },
+        {
+          "name": "Oshan X7 FutureSense 7 Seat",
+          "n": 13,
+          "year_min": 2025,
+          "year_max": 2026
+        },
+        {
+          "name": "Karvaan Base Model 1.0",
+          "n": 11,
+          "year_min": 2020,
+          "year_max": 2021
+        }
+      ]
+    },
+    {
+      "name": "MG",
+      "n": 92,
+      "models": [
+        {
+          "name": "HS Trophy",
+          "n": 59,
+          "year_min": 2021,
+          "year_max": 2025
+        },
+        {
+          "name": "HS PHEV",
+          "n": 19,
+          "year_min": 2025,
+          "year_max": 2026
+        },
+        {
+          "name": "HS 1.5 Turbo",
+          "n": 14,
+          "year_min": 2021,
+          "year_max": 2021
+        }
+      ]
+    },
+    {
+      "name": "Nissan",
+      "n": 79,
+      "models": [
+        {
+          "name": "Dayz X",
+          "n": 27,
+          "year_min": 2015,
+          "year_max": 2023
+        },
+        {
+          "name": "Dayz Highway Star S hybrid X pro pilot",
+          "n": 19,
+          "year_min": 2022,
+          "year_max": 2023
+        },
+        {
+          "name": "Dayz Highway Star G",
+          "n": 18,
+          "year_min": 2013,
+          "year_max": 2022
+        },
+        {
+          "name": "Sunny",
+          "n": 15,
+          "year_min": 1998,
+          "year_max": 1998
+        }
+      ]
+    },
+    {
+      "name": "Mercedes Benz",
+      "n": 49,
+      "models": [
+        {
+          "name": "C Class C180",
+          "n": 24,
+          "year_min": 2007,
+          "year_max": 2013
+        },
+        {
+          "name": "C Class C200",
+          "n": 13,
+          "year_min": 2007,
+          "year_max": 2007
+        },
+        {
+          "name": "E Class 4th (W212) Generation E200",
+          "n": 12,
+          "year_min": 2010,
+          "year_max": 2013
+        }
+      ]
+    },
+    {
+      "name": "Jaecoo",
+      "n": 34,
+      "models": [
+        {
+          "name": "J5 Premium",
+          "n": 18,
+          "year_min": 2026,
+          "year_max": 2026
+        },
+        {
+          "name": "J7 Premium",
+          "n": 16,
+          "year_min": 2026,
+          "year_max": 2026
+        }
+      ]
+    },
+    {
+      "name": "Proton",
+      "n": 26,
+      "models": [
+        {
+          "name": "X70 Premium FWD",
+          "n": 15,
+          "year_min": 2021,
+          "year_max": 2022
+        },
+        {
+          "name": "Saga 1.3L Ace A/T",
+          "n": 11,
+          "year_min": 2022,
+          "year_max": 2022
+        }
+      ]
+    },
+    {
+      "name": "Tank",
+      "n": 26,
+      "models": [
+        {
+          "name": "500 HEV",
+          "n": 15,
+          "year_min": 2026,
+          "year_max": 2026
+        },
+        {
+          "name": "500 PHEV",
+          "n": 11,
+          "year_min": 2026,
+          "year_max": 2026
+        }
+      ]
+    },
+    {
+      "name": "DFSK",
+      "n": 23,
+      "models": [
+        {
+          "name": "Glory 580 Pro",
+          "n": 23,
+          "year_min": 2021,
+          "year_max": 2024
+        }
+      ]
+    },
+    {
+      "name": "Peugeot",
+      "n": 18,
+      "models": [
+        {
+          "name": "2008 Allure",
+          "n": 18,
+          "year_min": 2022,
+          "year_max": 2024
+        }
+      ]
+    },
+    {
+      "name": "Jetour",
+      "n": 14,
+      "models": [
+        {
+          "name": "Dashing Deluxe",
+          "n": 14,
+          "year_min": 2025,
+          "year_max": 2026
+        }
+      ]
+    },
+    {
+      "name": "JAC",
+      "n": 13,
+      "models": [
+        {
+          "name": "T9 Hunter",
+          "n": 13,
+          "year_min": 2025,
+          "year_max": 2025
+        }
+      ]
+    },
+    {
+      "name": "BYD",
+      "n": 12,
+      "models": [
+        {
+          "name": "Atto 3 Advance",
+          "n": 12,
+          "year_min": 2025,
+          "year_max": 2026
+        }
+      ]
+    },
+    {
+      "name": "FAW",
+      "n": 12,
+      "models": [
+        {
+          "name": "V2 VCT-i",
+          "n": 12,
+          "year_min": 2017,
+          "year_max": 2018
+        }
+      ]
+    },
+    {
+      "name": "Prince",
+      "n": 12,
+      "models": [
+        {
+          "name": "Pearl MT",
+          "n": 12,
+          "year_min": 2021,
+          "year_max": 2022
+        }
+      ]
+    },
+    {
+      "name": "BAIC",
+      "n": 10,
+      "models": [
+        {
+          "name": "BJ40 Exclusive",
+          "n": 10,
+          "year_min": 2022,
+          "year_max": 2022
+        }
+      ]
+    }
+  ],
+  "fuels": [
+    "CNG",
+    "Diesel",
+    "Electric",
+    "Hybrid",
+    "LPG",
+    "PHEV",
+    "Petrol",
+    "Unknown"
+  ],
+  "conditions": [
+    "Used"
+  ],
+  "sale_types": [
+    {
+      "value": "Unknown",
+      "label": "Unknown"
+    }
+  ],
+  "cities": [
+    {
+      "value": "Lahore",
+      "label": "Lahore"
+    },
+    {
+      "value": "Karachi",
+      "label": "Karachi"
+    },
+    {
+      "value": "Islamabad",
+      "label": "Islamabad"
+    },
+    {
+      "value": "Rawalpindi",
+      "label": "Rawalpindi"
+    },
+    {
+      "value": "Faisalabad",
+      "label": "Faisalabad"
+    },
+    {
+      "value": "Multan",
+      "label": "Multan"
+    },
+    {
+      "value": "Peshawar",
+      "label": "Peshawar"
+    },
+    {
+      "value": "Gujranwala",
+      "label": "Gujranwala"
+    },
+    {
+      "value": "Sialkot",
+      "label": "Sialkot"
+    },
+    {
+      "value": "Sargodha",
+      "label": "Sargodha"
+    },
+    {
+      "value": "Hyderabad",
+      "label": "Hyderabad"
+    },
+    {
+      "value": "Abbottabad",
+      "label": "Abbottabad"
+    },
+    {
+      "value": "Wah Cantt",
+      "label": "Wah Cantt"
+    },
+    {
+      "value": "Bahawalpur",
+      "label": "Bahawalpur"
+    },
+    {
+      "value": "Mardan",
+      "label": "Mardan"
+    },
+    {
+      "value": "Gujrat",
+      "label": "Gujrat"
+    },
+    {
+      "value": "Jhelum",
+      "label": "Jhelum"
+    },
+    {
+      "value": "Quetta",
+      "label": "Quetta"
+    },
+    {
+      "value": "Okara",
+      "label": "Okara"
+    },
+    {
+      "value": "Sahiwal",
+      "label": "Sahiwal"
+    },
+    {
+      "value": "Other",
+      "label": "Other city"
+    }
+  ],
+  "year_range": [
+    1961,
+    2026
+  ],
+  "price_range_lakh": [
+    0.5,
+    1080.0
+  ],
+  "km_range": [
+    0,
+    500000
+  ],
+  "n_ads": 10589,
+  "n_raw_rows": 10589,
+  "source_sha256": "ab1467688ca7af229fe1ffe3fff8590bffb70a8cbf31bf6e6e653070ed230f61",
+  "feature_columns": [
+    "Brand",
+    "Brand_Model",
+    "Model_Year",
+    "Fuel",
+    "City",
+    "Cond",
+    "Trans",
+    "Year",
+    "Year_sq",
+    "KM_log",
+    "KM_log_sq",
+    "KM_missing"
+  ],
+  "intervals": {
+    "edges": [
+      4.0,
+      8.0,
+      15.0
+    ],
+    "q10": [
+      -0.41185625322809244,
+      -0.3569334985425601,
+      -0.31517575910103085,
+      -0.2710404302097362
+    ],
+    "q90": [
+      0.451061545783701,
+      0.330918087363541,
+      0.27757487003189063,
+      0.20641817337929363
+    ],
+    "counts": [
+      43,
+      252,
+      952,
+      7224
+    ]
+  },
+  "metrics": {
+    "holdout": {
+      "n": 2118,
+      "mae_lakh": 7.498026658137754,
+      "rmse_lakh": 21.55977205927748,
+      "r2_price": 0.8497356634616122,
+      "r2_log_price": 0.8889611201697682,
+      "median_ape": 0.08087891533944958,
+      "within_20pct": 0.7743153918791312,
+      "within_3_lakh": 0.5585457979225684
+    },
+    "holdout_price_bands": {
+      "under_5_lakh": {
+        "n": 33,
+        "mae_lakh": 1.4821150261115372,
+        "rmse_lakh": 2.2041375038845277,
+        "r2_price": -6.087688473986943,
+        "r2_log_price": -2.025302894708944,
+        "median_ape": 0.24757529383189655,
+        "within_20pct": 0.42424242424242425,
+        "within_3_lakh": 0.8181818181818182
+      },
+      "5_to_15_lakh": {
+        "n": 318,
+        "mae_lakh": 2.5480413262319486,
+        "rmse_lakh": 5.3325217545427455,
+        "r2_price": -3.3014549998880636,
+        "r2_log_price": -0.3538819671735598,
+        "median_ape": 0.1525393722048608,
+        "within_20pct": 0.6194968553459119,
+        "within_3_lakh": 0.7610062893081762
+      },
+      "15_to_25_lakh": {
+        "n": 343,
+        "mae_lakh": 3.420230495150154,
+        "rmse_lakh": 7.079813805012093,
+        "r2_price": -4.894313181282768,
+        "r2_log_price": -1.4502600888999546,
+        "median_ape": 0.09259861247200618,
+        "within_20pct": 0.7784256559766763,
+        "within_3_lakh": 0.6822157434402333
+      },
+      "25_lakh_and_up": {
+        "n": 1424,
+        "mae_lakh": 9.72506633742684,
+        "rmse_lakh": 25.938851421678113,
+        "r2_price": 0.8244184197100992,
+        "r2_log_price": 0.7756877809452698,
+        "median_ape": 0.06767581888010066,
+        "within_20pct": 0.8160112359550562,
+        "within_3_lakh": 0.47752808988764045
+      }
+    },
+    "cv5": {
+      "n": 10589,
+      "mae_lakh": 8.490231309396432,
+      "rmse_lakh": 30.934152296665125,
+      "r2_price": 0.7564838516946659,
+      "r2_log_price": 0.8857168597394611,
+      "median_ape": 0.08025893078126213,
+      "within_20pct": 0.7707998866748512,
+      "within_3_lakh": 0.5564264803097554
+    },
+    "interval_80_coverage_holdout": 0.8220018885741265
+  },
+  "sklearn_version": "1.9.1",
+  "runtime_versions": {
+    "python": "3.14.8",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "trained_at": "2026-12-03T12:30:06+00:00",
+  "data_note": "PakWheels used-car listings scraped on 2026-09-28."
+}

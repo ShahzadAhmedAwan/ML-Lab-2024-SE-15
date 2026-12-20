@@ -1,0 +1,1092 @@
+{
+  "artifact_id": "2db8e20353fc4b07-2026-12-03T12:29:41+00:00",
+  "dataset_name": "olx_2020",
+  "display_name": "OLX Pakistan 2020",
+  "source_file": "pakistan_used_cars_clean.csv",
+  "model_type": "sklearn.linear_model.LinearRegression",
+  "target": "natural_log_of_price_lakh",
+  "brands": [
+    {
+      "name": "Suzuki",
+      "n": 7906,
+      "models": [
+        {
+          "name": "Cultus VXR",
+          "n": 1568,
+          "year_min": 2000,
+          "year_max": 2018
+        },
+        {
+          "name": "Alto",
+          "n": 1480,
+          "year_min": 1990,
+          "year_max": 2018
+        },
+        {
+          "name": "Mehran VX",
+          "n": 854,
+          "year_min": 1990,
+          "year_max": 2018
+        },
+        {
+          "name": "Mehran VXR",
+          "n": 702,
+          "year_min": 1990,
+          "year_max": 2018
+        },
+        {
+          "name": "Bolan",
+          "n": 544,
+          "year_min": 1990,
+          "year_max": 2018
+        },
+        {
+          "name": "Khyber",
+          "n": 539,
+          "year_min": 1990,
+          "year_max": 2000
+        },
+        {
+          "name": "Cultus VXL",
+          "n": 317,
+          "year_min": 2001,
+          "year_max": 2018
+        },
+        {
+          "name": "Wagon R",
+          "n": 293,
+          "year_min": 2007,
+          "year_max": 2018
+        },
+        {
+          "name": "Swift",
+          "n": 260,
+          "year_min": 1991,
+          "year_max": 2018
+        },
+        {
+          "name": "Margalla",
+          "n": 252,
+          "year_min": 1990,
+          "year_max": 1998
+        },
+        {
+          "name": "Every",
+          "n": 206,
+          "year_min": 2003,
+          "year_max": 2018
+        },
+        {
+          "name": "Baleno",
+          "n": 185,
+          "year_min": 1998,
+          "year_max": 2006
+        },
+        {
+          "name": "Liana",
+          "n": 182,
+          "year_min": 2005,
+          "year_max": 2012
+        },
+        {
+          "name": "Other",
+          "n": 118,
+          "year_min": 1990,
+          "year_max": 2018
+        },
+        {
+          "name": "Cultus VX",
+          "n": 110,
+          "year_min": 1993,
+          "year_max": 2018
+        },
+        {
+          "name": "Every Wagon",
+          "n": 64,
+          "year_min": 2010,
+          "year_max": 2015
+        },
+        {
+          "name": "Hustler",
+          "n": 48,
+          "year_min": 2014,
+          "year_max": 2017
+        },
+        {
+          "name": "Jimny",
+          "n": 26,
+          "year_min": 2011,
+          "year_max": 2018
+        },
+        {
+          "name": "Carry",
+          "n": 24,
+          "year_min": 2011,
+          "year_max": 2011
+        },
+        {
+          "name": "Alto Lapin",
+          "n": 22,
+          "year_min": 2007,
+          "year_max": 2016
+        },
+        {
+          "name": "APV",
+          "n": 21,
+          "year_min": 2006,
+          "year_max": 2018
+        },
+        {
+          "name": "Kei",
+          "n": 17,
+          "year_min": 2006,
+          "year_max": 2007
+        },
+        {
+          "name": "Ravi",
+          "n": 16,
+          "year_min": 2013,
+          "year_max": 2013
+        },
+        {
+          "name": "Wagon R Stingray",
+          "n": 15,
+          "year_min": 2014,
+          "year_max": 2014
+        },
+        {
+          "name": "Vitara",
+          "n": 12,
+          "year_min": 2017,
+          "year_max": 2017
+        },
+        {
+          "name": "FX",
+          "n": 11,
+          "year_min": 2018,
+          "year_max": 2018
+        },
+        {
+          "name": "MR Wagon",
+          "n": 10,
+          "year_min": 2004,
+          "year_max": 2017
+        },
+        {
+          "name": "Spacia",
+          "n": 10,
+          "year_min": 2014,
+          "year_max": 2015
+        }
+      ]
+    },
+    {
+      "name": "Toyota",
+      "n": 4080,
+      "models": [
+        {
+          "name": "Corolla GLI",
+          "n": 925,
+          "year_min": 1994,
+          "year_max": 2018
+        },
+        {
+          "name": "Vitz",
+          "n": 552,
+          "year_min": 1999,
+          "year_max": 2018
+        },
+        {
+          "name": "Corolla XLI",
+          "n": 450,
+          "year_min": 1999,
+          "year_max": 2018
+        },
+        {
+          "name": "Corolla Altis",
+          "n": 306,
+          "year_min": 2002,
+          "year_max": 2018
+        },
+        {
+          "name": "Passo",
+          "n": 273,
+          "year_min": 2005,
+          "year_max": 2018
+        },
+        {
+          "name": "Aqua",
+          "n": 256,
+          "year_min": 2012,
+          "year_max": 2018
+        },
+        {
+          "name": "Corolla XE",
+          "n": 152,
+          "year_min": 1993,
+          "year_max": 2005
+        },
+        {
+          "name": "Other",
+          "n": 146,
+          "year_min": 1994,
+          "year_max": 2018
+        },
+        {
+          "name": "Prius",
+          "n": 138,
+          "year_min": 2007,
+          "year_max": 2018
+        },
+        {
+          "name": "Hilux",
+          "n": 136,
+          "year_min": 1994,
+          "year_max": 2018
+        },
+        {
+          "name": "Prado",
+          "n": 118,
+          "year_min": 1992,
+          "year_max": 2014
+        },
+        {
+          "name": "Land Cruiser",
+          "n": 66,
+          "year_min": 1990,
+          "year_max": 2018
+        },
+        {
+          "name": "Corolla 2.0 D",
+          "n": 65,
+          "year_min": 1997,
+          "year_max": 2010
+        },
+        {
+          "name": "Corolla Axio",
+          "n": 57,
+          "year_min": 2006,
+          "year_max": 2018
+        },
+        {
+          "name": "Premio",
+          "n": 51,
+          "year_min": 2003,
+          "year_max": 2017
+        },
+        {
+          "name": "Belta",
+          "n": 48,
+          "year_min": 2006,
+          "year_max": 2013
+        },
+        {
+          "name": "Corolla Fielder",
+          "n": 44,
+          "year_min": 2006,
+          "year_max": 2017
+        },
+        {
+          "name": "Pixis Epoch",
+          "n": 41,
+          "year_min": 2012,
+          "year_max": 2017
+        },
+        {
+          "name": "Platz",
+          "n": 37,
+          "year_min": 2002,
+          "year_max": 2006
+        },
+        {
+          "name": "Surf",
+          "n": 33,
+          "year_min": 1996,
+          "year_max": 2000
+        },
+        {
+          "name": "Rush",
+          "n": 27,
+          "year_min": 2007,
+          "year_max": 2018
+        },
+        {
+          "name": "Mark II",
+          "n": 24,
+          "year_min": 2001,
+          "year_max": 2004
+        },
+        {
+          "name": "86",
+          "n": 22,
+          "year_min": 1992,
+          "year_max": 2018
+        },
+        {
+          "name": "Duet",
+          "n": 21,
+          "year_min": 1999,
+          "year_max": 2006
+        },
+        {
+          "name": "Corolla Assista",
+          "n": 19,
+          "year_min": 2006,
+          "year_max": 2006
+        },
+        {
+          "name": "Fortuner",
+          "n": 19,
+          "year_min": 2013,
+          "year_max": 2018
+        },
+        {
+          "name": "Camry",
+          "n": 16,
+          "year_min": 2005,
+          "year_max": 2006
+        },
+        {
+          "name": "Mark X",
+          "n": 13,
+          "year_min": 2005,
+          "year_max": 2005
+        },
+        {
+          "name": "Probox",
+          "n": 13,
+          "year_min": 2006,
+          "year_max": 2006
+        },
+        {
+          "name": "Allion",
+          "n": 12,
+          "year_min": 2003,
+          "year_max": 2007
+        }
+      ]
+    },
+    {
+      "name": "Honda",
+      "n": 2820,
+      "models": [
+        {
+          "name": "Civic VTi Oriel Prosmatec",
+          "n": 396,
+          "year_min": 2000,
+          "year_max": 2018
+        },
+        {
+          "name": "Civic EXi",
+          "n": 382,
+          "year_min": 1990,
+          "year_max": 2006
+        },
+        {
+          "name": "City IVTEC",
+          "n": 363,
+          "year_min": 1999,
+          "year_max": 2018
+        },
+        {
+          "name": "City IDSI",
+          "n": 309,
+          "year_min": 1997,
+          "year_max": 2018
+        },
+        {
+          "name": "Civic Prosmetic",
+          "n": 254,
+          "year_min": 1997,
+          "year_max": 2018
+        },
+        {
+          "name": "Civic VTi",
+          "n": 208,
+          "year_min": 1995,
+          "year_max": 2018
+        },
+        {
+          "name": "Civic VTi Oriel",
+          "n": 124,
+          "year_min": 1999,
+          "year_max": 2018
+        },
+        {
+          "name": "City Aspire",
+          "n": 116,
+          "year_min": 2002,
+          "year_max": 2018
+        },
+        {
+          "name": "Other",
+          "n": 107,
+          "year_min": 1991,
+          "year_max": 2018
+        },
+        {
+          "name": "Vezel",
+          "n": 101,
+          "year_min": 2014,
+          "year_max": 2018
+        },
+        {
+          "name": "City Vario",
+          "n": 87,
+          "year_min": 2001,
+          "year_max": 2018
+        },
+        {
+          "name": "Accord",
+          "n": 78,
+          "year_min": 1998,
+          "year_max": 2018
+        },
+        {
+          "name": "Fit",
+          "n": 38,
+          "year_min": 2011,
+          "year_max": 2016
+        },
+        {
+          "name": "Acty",
+          "n": 37,
+          "year_min": 2012,
+          "year_max": 2018
+        },
+        {
+          "name": "BR-V",
+          "n": 34,
+          "year_min": 2017,
+          "year_max": 2018
+        },
+        {
+          "name": "N Wgn",
+          "n": 34,
+          "year_min": 2014,
+          "year_max": 2016
+        },
+        {
+          "name": "N Box",
+          "n": 31,
+          "year_min": 2014,
+          "year_max": 2017
+        },
+        {
+          "name": "Freed",
+          "n": 30,
+          "year_min": 2011,
+          "year_max": 2018
+        },
+        {
+          "name": "Grace Hybrid",
+          "n": 21,
+          "year_min": 2015,
+          "year_max": 2015
+        },
+        {
+          "name": "Civic Hybrid",
+          "n": 20,
+          "year_min": 2006,
+          "year_max": 2007
+        },
+        {
+          "name": "Life",
+          "n": 17,
+          "year_min": 2008,
+          "year_max": 2008
+        },
+        {
+          "name": "N One",
+          "n": 12,
+          "year_min": 2013,
+          "year_max": 2014
+        },
+        {
+          "name": "Airwave",
+          "n": 11,
+          "year_min": 2006,
+          "year_max": 2007
+        },
+        {
+          "name": "Vamos",
+          "n": 10,
+          "year_min": 2013,
+          "year_max": 2013
+        }
+      ]
+    },
+    {
+      "name": "Daihatsu",
+      "n": 1720,
+      "models": [
+        {
+          "name": "Mira",
+          "n": 549,
+          "year_min": 2006,
+          "year_max": 2018
+        },
+        {
+          "name": "Cuore",
+          "n": 483,
+          "year_min": 1993,
+          "year_max": 2012
+        },
+        {
+          "name": "Hijet",
+          "n": 333,
+          "year_min": 2007,
+          "year_max": 2018
+        },
+        {
+          "name": "Move",
+          "n": 131,
+          "year_min": 2007,
+          "year_max": 2018
+        },
+        {
+          "name": "Charade",
+          "n": 56,
+          "year_min": 1990,
+          "year_max": 2018
+        },
+        {
+          "name": "Atrai Wagon",
+          "n": 42,
+          "year_min": 2010,
+          "year_max": 2018
+        },
+        {
+          "name": "Cast",
+          "n": 29,
+          "year_min": 2015,
+          "year_max": 2016
+        },
+        {
+          "name": "Terios Kid",
+          "n": 25,
+          "year_min": 2006,
+          "year_max": 2012
+        },
+        {
+          "name": "Esse",
+          "n": 21,
+          "year_min": 2007,
+          "year_max": 2011
+        },
+        {
+          "name": "Other",
+          "n": 20,
+          "year_min": 2011,
+          "year_max": 2011
+        },
+        {
+          "name": "Boon",
+          "n": 17,
+          "year_min": 2014,
+          "year_max": 2015
+        },
+        {
+          "name": "Tanto",
+          "n": 14,
+          "year_min": 2012,
+          "year_max": 2015
+        }
+      ]
+    },
+    {
+      "name": "Nissan",
+      "n": 493,
+      "models": [
+        {
+          "name": "Dayz",
+          "n": 122,
+          "year_min": 2013,
+          "year_max": 2018
+        },
+        {
+          "name": "Clipper",
+          "n": 111,
+          "year_min": 2008,
+          "year_max": 2018
+        },
+        {
+          "name": "Sunny",
+          "n": 73,
+          "year_min": 1990,
+          "year_max": 2005
+        },
+        {
+          "name": "Dayz Highway Star",
+          "n": 63,
+          "year_min": 2013,
+          "year_max": 2017
+        },
+        {
+          "name": "Moco",
+          "n": 30,
+          "year_min": 2012,
+          "year_max": 2016
+        },
+        {
+          "name": "AD Van",
+          "n": 22,
+          "year_min": 2006,
+          "year_max": 2007
+        },
+        {
+          "name": "March",
+          "n": 18,
+          "year_min": 1998,
+          "year_max": 2006
+        },
+        {
+          "name": "Juke",
+          "n": 17,
+          "year_min": 2010,
+          "year_max": 2012
+        },
+        {
+          "name": "Roox",
+          "n": 16,
+          "year_min": 2014,
+          "year_max": 2015
+        },
+        {
+          "name": "Wingroad",
+          "n": 11,
+          "year_min": 2006,
+          "year_max": 2007
+        },
+        {
+          "name": "Tiida",
+          "n": 10,
+          "year_min": 2007,
+          "year_max": 2007
+        }
+      ]
+    },
+    {
+      "name": "Mitsubishi",
+      "n": 299,
+      "models": [
+        {
+          "name": "Lancer",
+          "n": 83,
+          "year_min": 1990,
+          "year_max": 2008
+        },
+        {
+          "name": "Ek Wagon",
+          "n": 47,
+          "year_min": 2007,
+          "year_max": 2017
+        },
+        {
+          "name": "Pajero Mini",
+          "n": 47,
+          "year_min": 1995,
+          "year_max": 2012
+        },
+        {
+          "name": "Pajero",
+          "n": 34,
+          "year_min": 1993,
+          "year_max": 2001
+        },
+        {
+          "name": "Mirage",
+          "n": 29,
+          "year_min": 2012,
+          "year_max": 2015
+        },
+        {
+          "name": "Minicab Bravo",
+          "n": 23,
+          "year_min": 2012,
+          "year_max": 2013
+        },
+        {
+          "name": "Galant",
+          "n": 14,
+          "year_min": 1990,
+          "year_max": 1994
+        },
+        {
+          "name": "Minica",
+          "n": 12,
+          "year_min": 2007,
+          "year_max": 2013
+        },
+        {
+          "name": "Other",
+          "n": 10,
+          "year_min": 2001,
+          "year_max": 2018
+        }
+      ]
+    },
+    {
+      "name": "Hyundai",
+      "n": 225,
+      "models": [
+        {
+          "name": "Santro",
+          "n": 184,
+          "year_min": 2000,
+          "year_max": 2008
+        },
+        {
+          "name": "Excel",
+          "n": 25,
+          "year_min": 1993,
+          "year_max": 1995
+        },
+        {
+          "name": "Other",
+          "n": 16,
+          "year_min": 1993,
+          "year_max": 1993
+        }
+      ]
+    },
+    {
+      "name": "KIA",
+      "n": 111,
+      "models": [
+        {
+          "name": "Classic",
+          "n": 41,
+          "year_min": 2000,
+          "year_max": 2003
+        },
+        {
+          "name": "Spectra",
+          "n": 25,
+          "year_min": 2001,
+          "year_max": 2003
+        },
+        {
+          "name": "Sportage",
+          "n": 24,
+          "year_min": 2002,
+          "year_max": 2004
+        },
+        {
+          "name": "Pride",
+          "n": 21,
+          "year_min": 1996,
+          "year_max": 1996
+        }
+      ]
+    },
+    {
+      "name": "Other Brands",
+      "n": 105,
+      "models": [
+        {
+          "name": "Other",
+          "n": 105,
+          "year_min": 1993,
+          "year_max": 2018
+        }
+      ]
+    },
+    {
+      "name": "Daewoo",
+      "n": 53,
+      "models": [
+        {
+          "name": "Racer",
+          "n": 53,
+          "year_min": 1992,
+          "year_max": 1996
+        }
+      ]
+    },
+    {
+      "name": "Mercedes",
+      "n": 50,
+      "models": [
+        {
+          "name": "C Class",
+          "n": 29,
+          "year_min": 1994,
+          "year_max": 2008
+        },
+        {
+          "name": "E Class",
+          "n": 21,
+          "year_min": 2005,
+          "year_max": 2005
+        }
+      ]
+    },
+    {
+      "name": "FAW",
+      "n": 42,
+      "models": [
+        {
+          "name": "X-PV",
+          "n": 25,
+          "year_min": 2012,
+          "year_max": 2018
+        },
+        {
+          "name": "V2",
+          "n": 17,
+          "year_min": 2017,
+          "year_max": 2018
+        }
+      ]
+    },
+    {
+      "name": "Mazda",
+      "n": 37,
+      "models": [
+        {
+          "name": "Scrum",
+          "n": 16,
+          "year_min": 2013,
+          "year_max": 2013
+        },
+        {
+          "name": "Carol",
+          "n": 11,
+          "year_min": 2015,
+          "year_max": 2015
+        },
+        {
+          "name": "RX8",
+          "n": 10,
+          "year_min": 2007,
+          "year_max": 2007
+        }
+      ]
+    },
+    {
+      "name": "Chevrolet",
+      "n": 34,
+      "models": [
+        {
+          "name": "Exclusive",
+          "n": 12,
+          "year_min": 2005,
+          "year_max": 2005
+        },
+        {
+          "name": "Joy",
+          "n": 11,
+          "year_min": 2006,
+          "year_max": 2008
+        },
+        {
+          "name": "Other",
+          "n": 11,
+          "year_min": 2006,
+          "year_max": 2006
+        }
+      ]
+    },
+    {
+      "name": "Subaru",
+      "n": 13,
+      "models": [
+        {
+          "name": "Other",
+          "n": 13,
+          "year_min": 2013,
+          "year_max": 2017
+        }
+      ]
+    }
+  ],
+  "fuels": [
+    "CNG",
+    "Diesel",
+    "Hybrid",
+    "LPG",
+    "Petrol"
+  ],
+  "conditions": [
+    "New",
+    "Used"
+  ],
+  "sale_types": [
+    {
+      "value": "Cash",
+      "label": "Cash"
+    },
+    {
+      "value": "Installment/Leasing",
+      "label": "Installment / Leasing"
+    }
+  ],
+  "cities": [
+    {
+      "value": "Karachi",
+      "label": "Karachi"
+    },
+    {
+      "value": "Unknown",
+      "label": "Not stated / other"
+    },
+    {
+      "value": "Lahore",
+      "label": "Lahore"
+    },
+    {
+      "value": "Islamabad",
+      "label": "Islamabad"
+    },
+    {
+      "value": "Rawalpindi",
+      "label": "Rawalpindi"
+    },
+    {
+      "value": "Multan",
+      "label": "Multan"
+    },
+    {
+      "value": "Faisalabad",
+      "label": "Faisalabad"
+    },
+    {
+      "value": "Peshawar",
+      "label": "Peshawar"
+    },
+    {
+      "value": "Other",
+      "label": "Other city"
+    }
+  ],
+  "year_range": [
+    1990,
+    2018
+  ],
+  "price_range_lakh": [
+    0.5,
+    150.0
+  ],
+  "km_range": [
+    0,
+    500000
+  ],
+  "n_ads": 18523,
+  "n_raw_rows": 20484,
+  "source_sha256": "2db8e20353fc4b073f2fc2409ac5f263fe5a127713ac1493ebaf5b31467fb8f6",
+  "feature_columns": [
+    "Brand",
+    "Brand_Model",
+    "Model_Year",
+    "Fuel",
+    "City",
+    "Cond",
+    "Trans",
+    "Year",
+    "Year_sq",
+    "KM_log",
+    "KM_log_sq",
+    "KM_missing"
+  ],
+  "intervals": {
+    "edges": [
+      4.0,
+      8.0,
+      15.0
+    ],
+    "q10": [
+      -0.3021239016048319,
+      -0.19886474280443364,
+      -0.17853897967589916,
+      -0.2046765848481371
+    ],
+    "q90": [
+      0.32288992482517503,
+      0.174793867343233,
+      0.18114801950582038,
+      0.24159426941128093
+    ],
+    "counts": [
+      2726,
+      5235,
+      4871,
+      1986
+    ]
+  },
+  "metrics": {
+    "holdout": {
+      "n": 3705,
+      "mae_lakh": 1.6243470036089416,
+      "rmse_lakh": 5.760519028859406,
+      "r2_price": 0.6533006801842514,
+      "r2_log_price": 0.8312188084283618,
+      "median_ape": 0.08793255926443282,
+      "within_20pct": 0.7883940620782726,
+      "within_3_lakh": 0.9031039136302295
+    },
+    "holdout_price_bands": {
+      "under_5_lakh": {
+        "n": 1170,
+        "mae_lakh": 0.7776180107607775,
+        "rmse_lakh": 1.952802805558547,
+        "r2_price": -2.3032707840373847,
+        "r2_log_price": 0.00047849630298779644,
+        "median_ape": 0.11827440935920619,
+        "within_20pct": 0.6897435897435897,
+        "within_3_lakh": 0.9641025641025641
+      },
+      "5_to_15_lakh": {
+        "n": 1998,
+        "mae_lakh": 1.0493717217215697,
+        "rmse_lakh": 1.7711759343440812,
+        "r2_price": 0.587140264242477,
+        "r2_log_price": 0.6106816565843272,
+        "median_ape": 0.0750740465398596,
+        "within_20pct": 0.8583583583583584,
+        "within_3_lakh": 0.9369369369369369
+      },
+      "15_to_25_lakh": {
+        "n": 403,
+        "mae_lakh": 2.1478872897836303,
+        "rmse_lakh": 3.2739633384641715,
+        "r2_price": -0.48206233252151676,
+        "r2_log_price": -1.8204754695767038,
+        "median_ape": 0.07090371271538186,
+        "within_20pct": 0.8312655086848635,
+        "within_3_lakh": 0.7617866004962779
+      },
+      "25_lakh_and_up": {
+        "n": 134,
+        "mae_lakh": 16.016039537302387,
+        "rmse_lakh": 28.37592702810979,
+        "r2_price": -0.2315656812848077,
+        "r2_log_price": -1.774196755367229,
+        "median_ape": 0.216850194201741,
+        "within_20pct": 0.47761194029850745,
+        "within_3_lakh": 0.291044776119403
+      }
+    },
+    "cv5": {
+      "n": 18523,
+      "mae_lakh": 1.5590724250288757,
+      "rmse_lakh": 5.0437444853172195,
+      "r2_price": 0.7006802144517906,
+      "r2_log_price": 0.8284767636696319,
+      "median_ape": 0.08903287199949278,
+      "within_20pct": 0.7920963126923285,
+      "within_3_lakh": 0.901851751876046
+    },
+    "interval_80_coverage_holdout": 0.8
+  },
+  "sklearn_version": "1.9.1",
+  "runtime_versions": {
+    "python": "3.14.8",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "trained_at": "2026-12-03T12:29:41+00:00",
+  "data_note": "OLX Pakistan listings collected around 2020."
+}
